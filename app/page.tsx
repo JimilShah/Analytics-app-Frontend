@@ -7,7 +7,7 @@ import {
   BarChart, Bar, PieChart, Pie, Cell
 } from "recharts";
 
-const API = process.env.NEXT_PUBLIC_API_BASE || "http://localhost:3001";
+const API = process.env.NEXT_PUBLIC_API_BASE || "https://analytics-appbackend.vercel.app/";
 
 export default function Dashboard() {
   const [stats, setStats] = useState<any>({});

@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Loader2 } from "lucide-react";
 
-const API = process.env.NEXT_PUBLIC_API_BASE || "http://localhost:3001";
+const API = process.env.NEXT_PUBLIC_API_BASE || "https://analytics-appbackend.vercel.app/";
 
 export default function ChatWithData() {
   const [query, setQuery] = useState("");
